@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>SendBox | Послуги відправки посилок</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75'>📦</text></svg>">
+</head>
+<body>
+    <!-- НАВІГАЦІЯ -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">📦</span>
+                <span class="logo-text">SendBox</span>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Головна</a></li>
+                <li><a href="#about" class="nav-link">Про нас</a></li>
+                <li><a href="#services" class="nav-link">Послуги</a></li>
+                <li><a href="#calculator" class="nav-link">Розрахунок</a></li>
+                <li><a href="#reviews" class="nav-link">Відгуки</a></li>
+                <li><a href="#contacts" class="nav-link">Контакти</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ГЕРОЇЧНА СЕКЦІЯ -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="fade-in">📦 Надішліть посилку!</h1>
+            <p class="fade-in delay-1">Швидко та надійно</p>
+            <p class="fade-in delay-2" style="font-size: 0.95rem; color: #ffd700; margin-bottom: 1.5rem;">⭐ Ми працюємо з найкращими сервісами</p>
+            <button class="btn-primary fade-in delay-3" onclick="document.getElementById('calculator').scrollIntoView({behavior: 'smooth'})">
+                Розрахувати
+            </button>
+        </div>
+    </section>
+
+    <!-- ПРО НАС -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Про нас</h2>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Відправка речей: Нова Пошта, Укрпошта та Міст Експрес</h3>
+                    
+                    <p><strong>📍 Де нас знайти?</strong></p>
+                    <p>Наше відділення розташоване на території <strong>санаторію Синяк</strong>, у приміщенні сувенірного магазинчика.</p>
+                    
+                    <p style="margin-top: 1.2rem;"><strong>📦 Що ми пропонуємо?</strong></p>
+                    <p>Ми здійснюємо швидку та зручну відправку речей будь-якою службою доставки:</p>
+                    <ul class="about-list">
+                        <li>✓ Нова Пошта</li>
+                        <li>✓ Укрпошта</li>
+                        <li>✓ Міст Експрес</li>
+                    </ul>
+                    
+                    <p style="margin-top: 1.2rem;"><strong>🚚 Додаткові послуги:</strong></p>
+                    <ul class="about-list">
+                        <li>✓ Забрати ваші валізи чи особисті речі з корпусу санаторію</li>
+                        <li>✓ Доставити їх у відділення для подальшої відправки</li>
+                    </ul>
+                    
+                    <p style="margin-top: 1.5rem; font-size: 1.1rem; font-weight: bold; color: var(--primary-color);">⚡ Швидко, зручно та поруч з вами!</p>
+                </div>
+                
+                <div class="about-image">
+                    <div class="about-card">
+                        <div class="about-icon">🏪</div>
+                        <h4>Сувенірний магазинчик</h4>
+                        <p>Санаторій Синяк</p>
+                        <a href="https://share.google/ftgHkMKGFJDaC42oD" target="_blank" class="btn-map">🗺️ Карта</a>
+                    </div>
+                    
+                    <div class="about-card">
+                        <div class="about-icon">⚡</div>
+                        <h4>Швидка служба</h4>
+                        <p>Забираємо та доставляємо речі</p>
+                    </div>
+                    
+                    <div class="about-card">
+                        <div class="about-icon">🤝</div>
+                        <h4>Надійні партнери</h4>
+                        <p>Працюємо з найкращими сервісами</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ПОСЛУГИ -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Послуги</h2>
+            
+            <div class="services-grid">
+                <!-- НОВА ПОШТА -->
+                <div class="service-card slide-up">
+                    <div class="service-logo">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Nova_Poshta_2022_logo.png/1280px-Nova_Poshta_2022_logo.png" alt="Нова Пошта">
+                    </div>
+                    <h3>Нова Пошта</h3>
+                    <p class="service-features">
+                        ✓ Відстеження<br>
+                        ✓ Застр  ховано<br>
+                        ✓ Повернення
+                    </p>
+                    <p class="service-price">від 150 грн</p>
+                </div>
+
+                <!-- УКР ПОШТА -->
+                <div class="service-card slide-up delay-1">
+                    <div class="service-logo">
+                        <img src="https://download.logo.wine/logo/Ukrposhta/Ukrposhta-Logo.wine.png" alt="УкрПошта">
+                    </div>
+                    <h3>УкрПошта</h3>
+                    <p class="service-features">
+                        ✓ Надійна<br>
+                        ✓ По всій Україні<br>
+                        ✓ Економічна
+                    </p>
+                    <p class="service-price">від 150 грн</p>
+                </div>
+
+                <!-- ПОШТА МІСТ -->
+                <div class="service-card slide-up delay-2">
+                    <div class="service-logo">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFp-e060kGDCRcf-Gs3ajStnoReQ4nKxgRGw&s" alt="Пошта Міст">
+                    </div>
+                    <h3>Міст Експрес</h3>
+                    <p class="service-features">
+                        ✓ Швидка<br>
+                        ✓ По місту<br>
+                        ✓ Дешево
+                    </p>
+                    <p class="service-price">від 150 грн</p>
+                </div>
+            </div>
+
+            <div class="discount-banner">
+                <h3>🎁 Акція</h3>
+                <p>3+ посилки = знижка <strong style="color: #ffd700;">-50 грн</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- КАЛЬКУЛЯТОР -->
+    <section id="calculator" class="calculator">
+        <div class="container">
+            <h2 class="section-title">Розрахунок вартості</h2>
+            
+            <div class="calculator-container">
+                <div class="calculator-form">
+                    <h3>Параметри посилки</h3>
+
+                    <div class="form-group">
+                        <label for="length">Довжина (см)</label>
+                        <input type="number" id="length" placeholder="30" min="1" value="30" onchange="updatePrice()">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="width">Ширина (см)</label>
+                        <input type="number" id="width" placeholder="20" min="1" value="20" onchange="updatePrice()">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="height">Висота (см)</label>
+                        <input type="number" id="height" placeholder="15" min="1" value="15" onchange="updatePrice()">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="weight">Вага (кг)</label>
+                        <input type="number" id="weight" placeholder="2" min="0.1" step="0.1" value="2" onchange="updatePrice()">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Послуга</label>
+                        <select id="service" onchange="updatePrice()">
+                            <option value="nova-poshta">Нова Пошта</option>
+                            <option value="ukr-poshta">УкрПошта</option>
+                            <option value="poshta-mist">Міст Експрес</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="quantity">Кількість посилок</label>
+                        <input type="number" id="quantity" placeholder="1" min="1" value="1" onchange="updatePrice()">
+                    </div>
+
+                    <div class="price-note">
+                        ⚠️ Вага > 40 кг: +50 грн за кожні 10 кг
+                    </div>
+                </div>
+
+                <div class="calculator-result">
+                    <h3>Вартість</h3>
+                    
+                    <div class="result-item">
+                        <span>Розміри:</span>
+                        <span id="sizeResult">30×20×15 см</span>
+                    </div>
+
+                    <div class="result-item">
+                        <span>Вага:</span>
+                        <span id="weightResult">2 кг</span>
+                    </div>
+
+                    <div class="result-item">
+                        <span>Послуга:</span>
+                        <span id="serviceResult">Нова Пошта</span>
+                    </div>
+
+                    <div class="result-item">
+                        <span>Базова ціна:</span>
+                        <span id="basePrice" class="price-highlight">150 грн</span>
+                    </div>
+
+                    <div class="result-item" id="discountItem" style="display:none;">
+                        <span>Знижка:</span>
+                        <span id="discount" style="color: #ffd700; font-weight: bold;">-50 грн</span>
+                    </div>
+
+                    <div class="result-total">
+                        <span>Разом:</span>
+                        <span id="finalPrice">150 грн</span>
+                    </div>
+
+                    <a href="tel:+380661342902" class="btn-call">
+                        📞 Зв'язатися з нами
+                    </a>
+                    <p class="call-info">+38 (066) 134-29-02<br>Пн-Пт: 10:00-18:00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ВІДГУКИ -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2 class="section-title">Відгуки</h2>
+            
+            <!-- ФОРМА ДЛЯ ВІДГУКУ -->
+            <div class="review-form-section">
+                <h3>Ваша оцінка</h3>
+                <form class="review-form" onsubmit="submitReview(event)">
+                    <div class="form-group">
+                        <label for="reviewName">Ім'я</label>
+                        <input type="text" id="reviewName" placeholder="Ваше ім'я" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Оцінка</label>
+                        <div class="rating-input">
+                            <input type="radio" id="star5" name="rating" value="5" required>
+                            <label for="star5" class="star">⭐</label>
+                            <input type="radio" id="star4" name="rating" value="4">
+                            <label for="star4" class="star">⭐</label>
+                            <input type="radio" id="star3" name="rating" value="3">
+                            <label for="star3" class="star">⭐</label>
+                            <input type="radio" id="star2" name="rating" value="2">
+                            <label for="star2" class="star">⭐</label>
+                            <input type="radio" id="star1" name="rating" value="1">
+                            <label for="star1" class="star">⭐</label>
+                        </div>
+                        <span id="ratingValue" class="rating-value">0 ⭐</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reviewText">Відгук</label>
+                        <textarea id="reviewText" placeholder="Ваша думка..." required rows="3"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Надіслати</button>
+                </form>
+            </div>
+
+            <!-- СПИСОК ВІДГУКІВ -->
+            <div class="reviews-list" id="reviewsList">
+                <!-- Відгуки будуть додані JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- КОНТАКТИ -->
+    <section id="contacts" class="contacts">
+        <div class="container">
+            <h2 class="section-title">Контакти</h2>
+            
+            <div class="contacts-grid">
+                <div class="contact-card">
+                    <h3>📞 Телефон</h3>
+                    <p><a href="tel:+380661342902">+38 (066) 134-29-02</a></p>
+                    <p class="small-text">Пн-Пт: 10:00-18:00</p>
+                </div>
+
+                <div class="contact-card">
+                    <h3>📧 Email</h3>
+                    <p><a href="mailto:illyamartyn099@gmail.com">illyamartyn099@gmail.com</a></p>
+                </div>
+
+                <div class="contact-card">
+                    <h3>🕐 Адреса</h3>
+                    <p>Сувенірний магазинчик</p>
+                    <p class="small-text">Санаторій Синяк</p>
+                    <a href="https://share.google/ftgHkMKGFJDaC42oD" target="_blank" class="btn-map">🗺️ Карта</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ФУТЕР -->
+    <footer class="footer">
+        <p>&copy; 2026 SendBox | Всі права захищені</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
